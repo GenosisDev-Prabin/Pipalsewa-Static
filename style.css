@@ -1217,55 +1217,91 @@ footer {
 
 /* ===== PRIVACY PAGE STYLES ===== */
 .privacy-section {
-  padding: 120px 0 80px;
+  padding: 72px 0 96px;
   background: var(--ivory);
-  min-height: calc(100vh - 400px);
 }
 
 .privacy-container {
-  max-width: 800px;
+  max-width: 860px;
   margin: 0 auto;
 }
 
 .privacy-title {
-  font-size: clamp(2.2rem, 5vw, 3.5rem);
-  font-weight: 600;
+  font-family: 'Fraunces', serif;
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  font-weight: 500;
+  line-height: 1.1;
   color: var(--forest);
-  margin-bottom: 2.5rem;
+  margin-bottom: 2rem;
 }
 
 .privacy-card {
   background: var(--paper);
   border: 1px solid var(--line);
+  border-top: 3px solid var(--forest);
   padding: 48px;
   border-radius: 8px;
-  box-shadow: 0 10px 30px rgba(21, 59, 44, 0.03);
+  box-shadow: 0 10px 30px rgba(21, 59, 44, 0.04);
 }
 
 .privacy-block {
-  margin-bottom: 2.5rem;
+  padding-bottom: 2rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--line);
 }
 
 .privacy-block:last-child {
+  padding-bottom: 0;
   margin-bottom: 0;
+  border-bottom: none;
 }
 
 .privacy-subtitle {
-  font-size: 1.45rem;
+  font-family: 'Fraunces', serif;
+  font-size: clamp(1.15rem, 2.4vw, 1.45rem);
   font-weight: 500;
-  color: var(--forest-2);
-  margin-bottom: 1rem;
+  line-height: 1.3;
+  color: var(--forest);
+  margin-bottom: 0.9rem;
 }
 
 .privacy-p {
   font-size: 15px;
   line-height: 1.75;
   color: var(--ink-soft);
-  margin-bottom: 1.2rem;
+  margin-bottom: 1rem;
 }
 
 .privacy-p:last-child {
   margin-bottom: 0;
+}
+
+ul.privacy-p {
+  padding-left: 4px;
+}
+
+ul.privacy-p li {
+  margin-bottom: 6px;
+}
+
+ul.privacy-p li::marker {
+  color: var(--forest-3);
+}
+
+.privacy-p strong {
+  color: var(--forest);
+  font-weight: 600;
+}
+
+.privacy-p a {
+  color: var(--forest);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  word-break: break-word;
+}
+
+.privacy-p a:hover {
+  color: var(--marigold-deep);
 }
 
 /* ===== RESPONSIVE ===== */
@@ -1381,5 +1417,45 @@ footer {
   }
   .wrap {
     padding: 0 20px;
+  }
+  .privacy-section {
+    padding: 44px 0 64px;
+  }
+  .privacy-title {
+    margin-bottom: 1.4rem;
+  }
+  .privacy-card {
+    padding: 26px 20px;
+  }
+  .privacy-block {
+    padding-bottom: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+  .privacy-p {
+    font-size: 14.5px;
+  }
+  ul.privacy-p {
+    margin-left: 16px !important;
+  }
+}
+
+@media (max-width: 400px) {
+  .nav {
+    padding: 10px 14px;
+    gap: 8px;
+  }
+  .brand {
+    gap: 8px;
+  }
+  .brand img {
+    width: 32px;
+    height: 32px;
+  }
+  .brand-name {
+    font-size: 14px;
+  }
+  .nav .btn {
+    padding: 7px 12px;
+    font-size: 12px;
   }
 }
