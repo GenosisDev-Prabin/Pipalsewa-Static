@@ -6,8 +6,10 @@ backend:
   # uncomment the line below and replace with your worker URL for 1-click GitHub OAuth login:
   # base_url: https://sveltia-cms-auth.YOUR-SUBDOMAIN.workers.dev
 
+app_title: "Pipal CMS"
 site_url: https://pipalsewa.com
-logo_url: ../img/favicon.png
+logo:
+  src: ../img/favicon.png
 
 media_folder: "img"
 public_folder: "img"
