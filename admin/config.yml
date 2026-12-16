@@ -1,0 +1,279 @@
+backend:
+  name: github
+  repo: GenosisDev-Prabin/Pipalsewa-Static
+  branch: main
+  # After deploying sveltia-cms-auth to Cloudflare Workers (free),
+  # uncomment the line below and replace with your worker URL for 1-click GitHub OAuth login:
+  # base_url: https://sveltia-cms-auth.YOUR-SUBDOMAIN.workers.dev
+
+site_url: https://pipalsewa.com
+logo_url: ../img/favicon.png
+
+media_folder: "img"
+public_folder: "img"
+
+collections:
+  - name: "pages"
+    label: "Pages"
+    files:
+      - name: "home"
+        label: "Home Page"
+        file: "content/home.json"
+        fields:
+          - label: "Hero Section"
+            name: "hero"
+            widget: "object"
+            collapsed: true
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Heading (Start)", name: "headingStart", widget: "string" }
+              - { label: "Heading (Italic Highlight)", name: "headingHighlight", widget: "string" }
+              - { label: "Subheading / Description", name: "lede", widget: "text" }
+              - { label: "Primary Button Text", name: "primaryCtaLabel", widget: "string" }
+              - { label: "Primary Button Link", name: "primaryCtaUrl", widget: "string" }
+              - { label: "Secondary Button Text", name: "secondaryCtaLabel", widget: "string" }
+              - { label: "Secondary Button Link", name: "secondaryCtaUrl", widget: "string" }
+              - { label: "Hero Image", name: "image", widget: "image" }
+              - { label: "Hero Image Alt Text", name: "imageAlt", widget: "string" }
+
+          - label: "Showcase Banner Image"
+            name: "banner"
+            widget: "object"
+            collapsed: true
+            fields:
+              - { label: "Banner Image", name: "image", widget: "image" }
+              - { label: "Banner Alt Text", name: "imageAlt", widget: "string" }
+
+          - label: "Why Choose Us Section"
+            name: "why"
+            widget: "object"
+            collapsed: true
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Heading", name: "heading", widget: "string" }
+              - label: "Paragraphs"
+                name: "paragraphs"
+                widget: "list"
+                field: { label: "Paragraph", name: "text", widget: "text" }
+              - { label: "Quote", name: "quote", widget: "string" }
+              - { label: "Quote Author", name: "quoteAuthor", widget: "string" }
+              - label: "Checklist Items"
+                name: "checklist"
+                widget: "list"
+                field: { label: "Item", name: "item", widget: "string" }
+
+          - label: "Care / Services Section"
+            name: "care"
+            widget: "object"
+            collapsed: true
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Heading", name: "heading", widget: "string" }
+              - { label: "Subtitle", name: "subtitle", widget: "text" }
+              - label: "Care Cards"
+                name: "cards"
+                widget: "list"
+                fields:
+                  - label: "Icon"
+                    name: "icon"
+                    widget: "select"
+                    options: ["stethoscope", "home", "phone", "eye", "heart", "shield"]
+                    default: "stethoscope"
+                  - { label: "Title", name: "title", widget: "string" }
+                  - { label: "Description", name: "description", widget: "text" }
+
+          - label: "Convenience Section"
+            name: "convenience"
+            widget: "object"
+            collapsed: true
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Heading", name: "heading", widget: "string" }
+              - { label: "Subtitle", name: "subtitle", widget: "text" }
+              - label: "Convenience Items"
+                name: "items"
+                widget: "list"
+                fields:
+                  - label: "Icon"
+                    name: "icon"
+                    widget: "select"
+                    options: ["car", "escort", "clock", "headset", "doctor", "shield"]
+                    default: "shield"
+                  - { label: "Title", name: "title", widget: "string" }
+                  - { label: "Description", name: "description", widget: "text" }
+              - { label: "Closing Tagline", name: "tagline", widget: "string" }
+
+          - label: "Mobile App Section"
+            name: "app"
+            widget: "object"
+            collapsed: true
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Heading", name: "heading", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - label: "Feature Checklist"
+                name: "features"
+                widget: "list"
+                field: { label: "Feature", name: "feature", widget: "string" }
+              - { label: "SOS Card Title", name: "sosTitle", widget: "string" }
+              - label: "SOS Bullet Points"
+                name: "sosItems"
+                widget: "list"
+                field: { label: "Item", name: "item", widget: "string" }
+              - label: "SOS Badges"
+                name: "sosBadges"
+                widget: "list"
+                field: { label: "Badge", name: "badge", widget: "string" }
+              - { label: "App Store URL", name: "appStoreUrl", widget: "string" }
+              - { label: "Google Play URL", name: "googlePlayUrl", widget: "string" }
+              - { label: "Footnote", name: "footnote", widget: "string" }
+              - { label: "App Mockup Image", name: "image", widget: "image" }
+              - { label: "App Mockup Alt Text", name: "imageAlt", widget: "string" }
+
+          - label: "Membership Benefits Section"
+            name: "membership"
+            widget: "object"
+            collapsed: true
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Heading", name: "heading", widget: "string" }
+              - { label: "Pricing / Tagline", name: "tagline", widget: "string" }
+              - label: "Benefit Items"
+                name: "items"
+                widget: "list"
+                fields:
+                  - label: "Icon"
+                    name: "icon"
+                    widget: "select"
+                    options:
+                      - "card"
+                      - "wellness"
+                      - "nursing"
+                      - "discount"
+                      - "family"
+                      - "hotline"
+                      - "report"
+                      - "transport"
+                      - "calendar"
+                      - "video"
+                      - "coordinator"
+                      - "sos"
+                      - "ambulance"
+                      - "mobile"
+                      - "smile"
+                    default: "card"
+                  - { label: "Title", name: "title", widget: "string" }
+                  - { label: "Description", name: "description", widget: "text" }
+
+          - label: "Our Mission Section"
+            name: "mission"
+            widget: "object"
+            collapsed: true
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Heading Line 1", name: "headingLine1", widget: "string" }
+              - { label: "Heading Line 2", name: "headingLine2", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - label: "Mission Points"
+                name: "points"
+                widget: "list"
+                field: { label: "Point", name: "point", widget: "string" }
+              - { label: "Mission Image", name: "image", widget: "image" }
+              - { label: "Mission Image Alt Text", name: "imageAlt", widget: "string" }
+
+          - label: "Contact Section"
+            name: "contactSection"
+            widget: "object"
+            collapsed: true
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Heading Line 1", name: "headingLine1", widget: "string" }
+              - { label: "Heading Line 2", name: "headingLine2", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "Form Title", name: "formTitle", widget: "string" }
+              - { label: "Form Subtitle", name: "formSubtitle", widget: "string" }
+              - { label: "Submit Button Label", name: "submitLabel", widget: "string" }
+
+          - label: "Closing Banner Section"
+            name: "closing"
+            widget: "object"
+            collapsed: true
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Heading (Start)", name: "headingStart", widget: "string" }
+              - { label: "Heading (Italic Highlight)", name: "headingHighlight", widget: "string" }
+              - { label: "Website Button Text", name: "websiteBtnLabel", widget: "string" }
+              - { label: "Website Button Link", name: "websiteBtnUrl", widget: "string" }
+              - { label: "Primary Button Text", name: "primaryBtnLabel", widget: "string" }
+              - { label: "Primary Button Link", name: "primaryBtnUrl", widget: "string" }
+              - label: "Info Strip Items"
+                name: "strip"
+                widget: "list"
+                fields:
+                  - { label: "Label", name: "label", widget: "string" }
+                  - { label: "Value", name: "value", widget: "string" }
+
+      - name: "privacy"
+        label: "Privacy Policy"
+        file: "content/privacy.md"
+        fields:
+          - { label: "Page Heading", name: "title", widget: "string" }
+          - { label: "SEO Page Title", name: "seoTitle", widget: "string" }
+          - { label: "SEO Meta Description", name: "seoDescription", widget: "text" }
+          - { label: "Policy Content (use ## for section headings)", name: "body", widget: "markdown" }
+
+  - name: "settings"
+    label: "Site Settings & Links"
+    files:
+      - name: "site"
+        label: "General, Navigation, SEO & Contact"
+        file: "content/site.json"
+        fields:
+          - { label: "Site Name", name: "siteName", widget: "string" }
+          - { label: "Header Tagline", name: "tagline", widget: "string" }
+          - { label: "Site Logo / Favicon", name: "logo", widget: "image" }
+          - { label: "Top Bar Button Label", name: "navCtaLabel", widget: "string" }
+          - { label: "Top Bar Button URL", name: "navCtaUrl", widget: "string" }
+
+          - label: "SEO & Social Sharing"
+            name: "seo"
+            widget: "object"
+            collapsed: true
+            fields:
+              - { label: "Page Title", name: "title", widget: "string" }
+              - { label: "Meta Description", name: "description", widget: "text" }
+              - { label: "Keywords", name: "keywords", widget: "string" }
+              - { label: "Author", name: "author", widget: "string" }
+              - { label: "Social Share Title (OG/Twitter)", name: "ogTitle", widget: "string" }
+              - { label: "Social Share Description", name: "ogDescription", widget: "text" }
+              - { label: "Social Share Image URL", name: "ogImage", widget: "string" }
+              - { label: "Canonical URL", name: "canonicalUrl", widget: "string" }
+
+          - label: "Contact Info & Social Links"
+            name: "contact"
+            widget: "object"
+            collapsed: true
+            fields:
+              - { label: "Phone Display", name: "phone", widget: "string" }
+              - { label: "Phone Link (tel:...)", name: "phoneHref", widget: "string" }
+              - { label: "Email Address", name: "email", widget: "string" }
+              - { label: "Location", name: "location", widget: "string" }
+              - { label: "Managed By Name", name: "managedByName", widget: "string" }
+              - { label: "Managed By URL", name: "managedByUrl", widget: "string" }
+              - { label: "Managed By Location", name: "managedByLocation", widget: "string" }
+              - { label: "Contact Form Action URL (Formspree)", name: "formspreeAction", widget: "string" }
+              - label: "Social Media Links"
+                name: "socials"
+                widget: "list"
+                fields:
+                  - { label: "Short Label (e.g. f, ig, 𝕏, TT)", name: "label", widget: "string" }
+                  - { label: "Platform Name", name: "name", widget: "string" }
+                  - { label: "Profile URL", name: "url", widget: "string" }
+
+          - label: "Footer"
+            name: "footer"
+            widget: "object"
+            collapsed: true
+            fields:
+              - { label: "Footer Description", name: "description", widget: "text" }
+              - { label: "Copyright Text (before Managed By link)", name: "copyrightPrefix", widget: "string" }

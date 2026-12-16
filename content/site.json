@@ -1,0 +1,53 @@
+{
+  "siteName": "Pipal Swastha Sewa",
+  "tagline": "Rooted care, anywhere",
+  "logo": "img/favicon.png",
+  "navCtaLabel": "Member Portal",
+  "navCtaUrl": "https://member.pipalsewa.com",
+  "seo": {
+    "title": "Pipal Swastha Sewa | Premium Healthcare Membership for Nepalis Abroad",
+    "description": "Pipal Swastha Sewa connects Nepalis abroad with proactive, high-quality healthcare for loved ones back home in Nepal. A premium health membership bridging the distance.",
+    "keywords": "Pipal Sewa, Nepal healthcare, health membership Nepal, NRI healthcare, care for family in Nepal, Nepali diaspora health, premium medical care Nepal",
+    "author": "Pipal Sewa LLC",
+    "ogTitle": "Pipal Swastha Sewa | Premium Healthcare Membership",
+    "ogDescription": "Proactive, high-quality healthcare for your loved ones back home in Nepal — bridging the distance between you and your family.",
+    "ogImage": "https://pipalsewa.com/og-image.jpg",
+    "canonicalUrl": "https://pipalsewa.com/"
+  },
+  "contact": {
+    "phone": "571-301-4626",
+    "phoneHref": "tel:5713014626",
+    "email": "info@pipalsewa.com",
+    "location": "Virginia, USA",
+    "managedByName": "Eaglerain Technologies",
+    "managedByUrl": "https://eaglerain.com.np/",
+    "managedByLocation": "Nepal",
+    "formspreeAction": "https://formspree.io/f/mqkrpawe",
+    "socials": [
+      {
+        "label": "f",
+        "name": "Facebook",
+        "url": "https://www.facebook.com"
+      },
+      {
+        "label": "ig",
+        "name": "Instagram",
+        "url": "https://www.instagram.com"
+      },
+      {
+        "label": "𝕏",
+        "name": "X",
+        "url": "https://x.com"
+      },
+      {
+        "label": "TT",
+        "name": "TikTok",
+        "url": "https://www.tiktok.com"
+      }
+    ]
+  },
+  "footer": {
+    "description": "A premium health membership for Nepalis abroad — bridging the distance between you and your loved ones back home.",
+    "copyrightPrefix": "© 2026 Pipal Sewa LLC · Registered in the Commonwealth of Virginia, USA · Website & app managed by"
+  }
+}

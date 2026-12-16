@@ -1,0 +1,253 @@
+{
+  "hero": {
+    "eyebrow": "For Nepalese families living abroad",
+    "headingStart": "Managing your loved ones' health,",
+    "headingHighlight": "from anywhere in the world.",
+    "lede": "Living abroad can make caring for aging parents stressful. Pipal Swastha Sewa coordinates their healthcare in Nepal and keeps you informed every step of the way.",
+    "primaryCtaLabel": "Get Started",
+    "primaryCtaUrl": "#contact",
+    "secondaryCtaLabel": "Services",
+    "secondaryCtaUrl": "#services",
+    "image": "img/favicon.png",
+    "imageAlt": "Pipal Swastha Sewa Logo"
+  },
+  "banner": {
+    "image": "img/site-image.png",
+    "imageAlt": "Pipal Swastha Sewa Platform in Use"
+  },
+  "why": {
+    "eyebrow": "Why choose Pipal Swastha Sewa",
+    "heading": "Because caring for your parents shouldn't stop at the border.",
+    "paragraphs": [
+      "Living abroad can make caring for aging parents stressful, especially when a health concern comes up on the other side of the world.",
+      "Pipal Swastha Sewa provides professional healthcare coordination and support so your loved ones receive the care they deserve, while you stay informed every step of the way."
+    ],
+    "quote": "\"We care for your parents, so you can live with peace of mind.\"",
+    "quoteAuthor": "Pipal Swastha Sewa",
+    "checklist": [
+      "Healthcare coordinator assigned to every family",
+      "Priority medical scheduling, no long waits",
+      "Home-based care from trained professionals",
+      "Emergency support, day or night",
+      "Regular family updates, wherever you are"
+    ]
+  },
+  "care": {
+    "eyebrow": "Care designed for seniors",
+    "heading": "Four routines that keep small issues from becoming big ones.",
+    "subtitle": "Preventive, consistent care tailored to the needs of aging parents in Nepal.",
+    "cards": [
+      {
+        "icon": "stethoscope",
+        "title": "Annual full body checkup",
+        "description": "Comprehensive yearly diagnostic screening to detect health concerns early."
+      },
+      {
+        "icon": "home",
+        "title": "Quarterly home visits",
+        "description": "Regular wellness assessments by trained healthcare professionals."
+      },
+      {
+        "icon": "phone",
+        "title": "Monthly phone consultations",
+        "description": "Routine check-ins with your dedicated care team."
+      },
+      {
+        "icon": "eye",
+        "title": "Eye & dental assessments",
+        "description": "Preventive screenings to support healthy aging."
+      }
+    ]
+  },
+  "convenience": {
+    "eyebrow": "Convenience & peace of mind",
+    "heading": "Everything around the appointment, taken care of too.",
+    "subtitle": "Support that removes the friction of getting to, through, and home from every visit.",
+    "items": [
+      {
+        "icon": "car",
+        "title": "Clinic transportation",
+        "description": "Complimentary pick-up and drop-off for clinic visits."
+      },
+      {
+        "icon": "escort",
+        "title": "Escort service",
+        "description": "Guidance and assistance throughout appointments."
+      },
+      {
+        "icon": "clock",
+        "title": "24/7 emergency response",
+        "description": "Immediate support when every second matters."
+      },
+      {
+        "icon": "headset",
+        "title": "Dedicated help desk",
+        "description": "Priority customer service for members and families."
+      },
+      {
+        "icon": "doctor",
+        "title": "One-on-one doctor consultations",
+        "description": "Connect directly with your loved one's doctors."
+      }
+    ],
+    "tagline": "Prepared. Protected. Connected."
+  },
+  "app": {
+    "eyebrow": "Free Pipal Sewa app",
+    "heading": "Your loved one's life-saving health information, always within reach.",
+    "description": "The app keeps a full medical snapshot on hand, and puts help one tap away. Track your loved ones' health, receive real-time alerts, connect with care coordinators, and manage everything — all from your phone.",
+    "features": [
+      "Blood type",
+      "Allergies",
+      "Medications",
+      "Medical conditions",
+      "Doctor information",
+      "Emergency contacts"
+    ],
+    "sosTitle": "One-touch SOS",
+    "sosItems": [
+      "Sends GPS location*",
+      "Texts emergency contacts",
+      "Calls designated emergency contact"
+    ],
+    "sosBadges": [
+      "Free",
+      "Private",
+      "Secure",
+      "No personal data collected"
+    ],
+    "appStoreUrl": "https://apps.apple.com/us/app/pipal-sewa/id6776566804",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.pipalsewa2.app",
+    "footnote": "*GPS location shared only when enabled.",
+    "image": "img/app-mockup-3screens.png",
+    "imageAlt": "Pipal Sewa App Mockups"
+  },
+  "membership": {
+    "eyebrow": "More than healthcare",
+    "heading": "A membership built around the whole family.",
+    "tagline": "Plans start for less than $3 a day",
+    "items": [
+      {
+        "icon": "card",
+        "title": "Included medical & prescription credits",
+        "description": "Built-in financial support for healthcare needs."
+      },
+      {
+        "icon": "wellness",
+        "title": "Wellness services",
+        "description": "Dietician consultation, physical therapy, rehabilitation services."
+      },
+      {
+        "icon": "nursing",
+        "title": "At-home nursing",
+        "description": "Easy access to home care services when needed."
+      },
+      {
+        "icon": "discount",
+        "title": "Exclusive member savings",
+        "description": "Up to 40% off select procedures, medications, and healthcare services."
+      },
+      {
+        "icon": "family",
+        "title": "Membership plans",
+        "description": "Tailored to your family's needs."
+      },
+      {
+        "icon": "hotline",
+        "title": "24/7 Emergency Hotline",
+        "description": "Dedicated number for emergencies and ambulance needs. One-touch SOS contact."
+      },
+      {
+        "icon": "report",
+        "title": "Access to Report",
+        "description": "You will have access to all medical reports of your loved one's online."
+      },
+      {
+        "icon": "transport",
+        "title": "Complimentary Transportation",
+        "description": "When needed, complimentary pick-up/drop-off for clinic visits."
+      },
+      {
+        "icon": "calendar",
+        "title": "Priority Clinic Services",
+        "description": "Member will have priority and escorted clinic visits and booking of appointments."
+      },
+      {
+        "icon": "video",
+        "title": "Online Consultations",
+        "description": "You can book an appointment with the medical staff to evaluate reports and consult services needed."
+      },
+      {
+        "icon": "coordinator",
+        "title": "Dedicated Health Coordinator",
+        "description": "Coordinator assigned for each member for any questions or needs."
+      },
+      {
+        "icon": "sos",
+        "title": "Emergency SOS Button",
+        "description": "Members' one-touch app with a dedicated phone number for critical emergencies."
+      },
+      {
+        "icon": "ambulance",
+        "title": "Ambulance Service",
+        "description": "If needed, emergency ambulance service will be provided as needed."
+      },
+      {
+        "icon": "mobile",
+        "title": "Member's Exclusive App Features",
+        "description": "Special Member's App will help keep track of your medical information and needs."
+      },
+      {
+        "icon": "smile",
+        "title": "A Smiling Face",
+        "description": "As a member, you become a part of the Pipal family. Your loved one will be treated no other way than like family."
+      }
+    ]
+  },
+  "mission": {
+    "eyebrow": "Our Mission",
+    "headingLine1": "Compassionate care,",
+    "headingLine2": "wherever you are",
+    "description": "Backed by experienced customer service and medical professionals, we deliver exceptional support and a seamless patient experience for Nepali families across the globe.",
+    "points": [
+      "Proactive health monitoring & early intervention for loved ones in Nepal",
+      "Coordination with trusted local hospitals, clinics, and specialist doctors",
+      "Emergency response management — we act fast when every minute counts",
+      "Regular health updates & reports so you are always in the loop"
+    ],
+    "image": "img/mission-mockup.png",
+    "imageAlt": "Pipal Sewa Mission Mockup"
+  },
+  "contactSection": {
+    "eyebrow": "Get In Touch",
+    "headingLine1": "Ready to join",
+    "headingLine2": "Pipal Sewa?",
+    "description": "Have questions or ready to enroll? Reach out — our team is here to help your family get the care they deserve.",
+    "formTitle": "Send us a message",
+    "formSubtitle": "We'll respond within 24 hours.",
+    "submitLabel": "Send Message →"
+  },
+  "closing": {
+    "eyebrow": "Helping families care from afar",
+    "headingStart": "Because caring for your parents shouldn't stop at the",
+    "headingHighlight": "border.",
+    "websiteBtnLabel": "www.PipalSewa.com",
+    "websiteBtnUrl": "https://www.pipalsewa.com",
+    "primaryBtnLabel": "Enroll a parent today",
+    "primaryBtnUrl": "#contact",
+    "strip": [
+      {
+        "label": "Website",
+        "value": "www.PipalSewa.com"
+      },
+      {
+        "label": "Support",
+        "value": "Dedicated help desk, 24/7"
+      },
+      {
+        "label": "App",
+        "value": "Free download for Android"
+      }
+    ]
+  }
+}
